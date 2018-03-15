@@ -9,3 +9,6 @@ Cyrus:
 - I will need to work with Vanja to figure out what endpoints he needs to add perks to cards.
 
 Vanja:
+- Researched how to set up React + Spring + Heroku.
+- UI now fetches and lists all perks with upvote and downvote buttons.
+- Need to set up React so that it's deployed on Heroku. A bit more research required.
