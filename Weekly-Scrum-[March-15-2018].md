@@ -7,3 +7,5 @@ Cyrus:
 - Added categories to Perks, added tests for PerkRestController and unit tests for Perks.
 - I am working on using a persistent database for the system (rather than H2DB). Tentatively we are going to use PostgreSQL. Once that is done, I will work on mapping Perks to Cards.
 - I will need to work with Vanja to figure out what endpoints he needs to add perks to cards.
+
+Vanja:
