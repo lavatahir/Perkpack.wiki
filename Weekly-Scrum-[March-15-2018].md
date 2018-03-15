@@ -8,6 +8,11 @@ Cyrus:
 - I am working on using a persistent database for the system (rather than H2DB). Tentatively we are going to use PostgreSQL. Once that is done, I will work on mapping Perks to Cards.
 - I will need to work with Vanja to figure out what endpoints he needs to add perks to cards.
 
+Ali:
+- Added authentication for endpoints
+- Fix up voting and down voting perks so user is only able to vote once.
+- Nothing is blocking me.
+
 Vanja:
 - Researched how to set up React + Spring + Heroku.
 - UI now fetches and lists all perks with upvote and downvote buttons.
