@@ -9,9 +9,9 @@ Cyrus:
 - I am not blocked by anyone, but Vanja may be blocked until I finish the endpoints for recommended/top perks.
 
 Vanja:
-- 
-- 
-- 
+- I did the majority of the UI in the last week.
+- I still need to do some additions and improvements as listed in the issues.
+- Some of the things I need to do are reliant on endpoints that still need to be created.
 
 Ali:
 - 
