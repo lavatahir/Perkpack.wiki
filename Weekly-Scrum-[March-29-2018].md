@@ -4,9 +4,9 @@ Lava:
 - Implementing the One-To-Many and Many-To-One reln b/w classes. I can implement the parent to child relationship, but I cant implement the child to parent.
 
 Vanja:
--
--
--
+- Worked on a bunch of UI stuff including starting the desktop version of the site.
+- Need to finish desktop version, add cards to various places in the site, do add perk page.
+- Not really blocked by anything at the moment, I think we crossed most hurdles already.
 
 Ali:
 -
