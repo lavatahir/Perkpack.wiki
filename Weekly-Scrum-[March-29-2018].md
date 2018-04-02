@@ -14,6 +14,7 @@ Ali:
 -
 
 Cyrus:
--
--
--
+- Since last week, I fixed a few bugs with category creation. I also changed the accounts endpoints to
+return the user ID on query, this feature was requested by Vanja for the front end. I finished working on an endpoint that returns top perks by score, which will be pulled into master once the recommended endpoint is complete.
+- I'm going to finish working on the recommended perks endpoint for the last week of the project.
+- Nothing is blocking my progress.
