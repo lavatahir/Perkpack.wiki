@@ -10,7 +10,7 @@ Vanja:
 
 Ali:
 - I added more tests for the card rest endpoints and adding an endpoint that will return the currently logged in user.
-- I will help Lava with the issues he has and fix minor bugs
+- I will help Lava with the problems he is having and will fix minor bugs
 - I don't have an issues and I'm not blocked
 
 Cyrus:
