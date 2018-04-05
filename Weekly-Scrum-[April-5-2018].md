@@ -1,5 +1,5 @@
 Lava:
-- Added E-R diagram, pair programming with Ali to solve the One-To-Many issue
+- Added E-R diagram, pair programming with Ali to solve the One-To-Many issue, added cardids to account, and the cardid the perk is associated with
 - Nothing as this is the last sprint
 - No blocks
 
