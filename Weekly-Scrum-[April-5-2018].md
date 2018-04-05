@@ -1,5 +1,7 @@
 Lava:
-- 
+- Added E-R diagram, pair programming with Ali to solve the One-To-Many issue
+- Nothing as this is the last sprint
+- No blocks
 
 Vanja:
 - 
