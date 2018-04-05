@@ -4,7 +4,9 @@ Lava:
 - No blocks
 
 Vanja:
-- 
+- Finished all the core functionality in the UI.
+- Didn't end up doing stretch goals like discover, search, etc.
+- Done so no blocks.
 
 Ali:
 -
