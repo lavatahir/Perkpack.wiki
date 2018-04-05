@@ -9,9 +9,9 @@ Vanja:
 - Not really blocked by anything at the moment, I think we crossed most hurdles already.
 
 Ali:
--
--
--
+- I added more tests for the card rest endpoints and adding an endpoint that will return the currently logged in user.
+- I will help Lava with the issues he has and fix minor bugs
+- I don't have an issues and I'm not blocked
 
 Cyrus:
 - Since last week, I fixed a few bugs with category creation. I also changed the accounts endpoints to
