@@ -14,6 +14,6 @@ Vanja:
 - Some of the things I need to do are reliant on endpoints that still need to be created.
 
 Ali:
-- 
-- 
-- 
+- I worked on up voting and down voting perks.
+- I will be working on adding more test for the card rest endpoints and adding an endpoint that will return the currently logged in user.
+- I don't have an issues and I'm not blocked
